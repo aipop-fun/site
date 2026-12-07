@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:41:27.260Z",
+  "generatedAt": "2026-12-07T14:25:10.698Z",
   "generator": "scripts/sync-github.mjs",
   "accounts": [
     "developerfred",
@@ -12,9 +12,9 @@
       "name": "codingsh",
       "bio": "Blockchain Developer, White Hat, Bridge builder and Decentralization specialist\n\nENS: codingsh.eth",
       "avatar": "https://avatars.githubusercontent.com/u/57037080?v=4",
-      "followers": 493,
+      "followers": 492,
       "following": 1651,
-      "publicRepos": 1253,
+      "publicRepos": 1255,
       "publicGists": 56,
       "location": "codingsh.eth",
       "company": null,
@@ -22,7 +22,7 @@
       "twitter": "Codingsh",
       "hireable": true,
       "createdAt": "2019-10-26T12:23:58Z",
-      "updatedAt": "2026-11-24T17:16:17Z",
+      "updatedAt": "2026-12-04T21:12:09Z",
       "url": "https://github.com/developerfred"
     },
     {
@@ -54,8 +54,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 23910,
-      "pushed": "2026-11-30T06:19:52Z",
+      "size": 27177,
+      "pushed": "2026-12-07T06:59:58Z",
       "created": "2026-10-14T18:15:03Z",
       "url": "https://github.com/aipop-fun/site",
       "home": "https://aipop-fun.github.io/site",
@@ -72,8 +72,8 @@
       "stars": 1,
       "forks": 2,
       "issues": 6,
-      "size": 31193,
-      "pushed": "2026-11-29T04:56:51Z",
+      "size": 31313,
+      "pushed": "2026-12-06T05:12:35Z",
       "created": "2020-11-12T14:55:20Z",
       "url": "https://github.com/developerfred/developerfred",
       "home": null,
@@ -90,8 +90,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 12334,
-      "pushed": "2026-11-23T14:00:40Z",
+      "size": 13375,
+      "pushed": "2026-11-30T14:54:01Z",
       "created": "2026-10-14T18:14:58Z",
       "url": "https://github.com/developerfred/developerfred.github.io",
       "home": "https://developerfred.github.io",
@@ -213,7 +213,7 @@
       "name": "agent-blackbox",
       "desc": "A tamper-evident flight recorder and prompt-injection firewall for AI coding agents. Claude Code first; Codex, Cursor and Gemini CLI next.",
       "lang": "TypeScript",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "issues": 1,
       "size": 1701,
@@ -3704,6 +3704,30 @@
     {
       "account": "developerfred",
       "type": "ForkEvent",
+      "repo": "SinTan1729/chhoto-url",
+      "at": "2026-12-05T11:09:21Z",
+      "ref": null,
+      "refType": null,
+      "action": "forked",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "ForkEvent",
+      "repo": "aquasecurity/trivy",
+      "at": "2026-12-05T11:08:16Z",
+      "ref": null,
+      "refType": null,
+      "action": "forked",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "ForkEvent",
       "repo": "lefttosolve2/open-math-agents",
       "at": "2026-11-28T21:46:41Z",
       "ref": null,
@@ -3844,342 +3868,6 @@
       "commits": 0,
       "message": null,
       "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/dev-limpeza",
-      "at": "2026-11-05T21:37:25Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "leptos-rs/leptos",
-      "at": "2026-11-04T16:33:38Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/lean-cache",
-      "at": "2026-11-04T02:38:00Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/lean-cache",
-      "at": "2026-11-04T02:16:25Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/lean-cache",
-      "at": "2026-11-04T02:14:57Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/lean-cache",
-      "at": "2026-11-04T02:13:05Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T21:54:24Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T21:40:13Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T21:37:18Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T21:33:44Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T21:30:22Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/ai-coding-foundations",
-      "at": "2026-11-03T20:43:11Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T15:18:04Z",
-      "ref": "refs/heads/feat/sdk-development",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T13:24:21Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T13:22:42Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T12:42:52Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T12:33:52Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T12:21:50Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T12:07:52Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T12:03:20Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T02:29:01Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T02:24:20Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T02:13:12Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T02:08:57Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T02:04:50Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T01:57:25Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T01:16:36Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-03T01:07:03Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
     }
   ],
   "topRepos": [
@@ -4257,6 +3945,24 @@
     },
     {
       "owner": "developerfred",
+      "name": "agent-blackbox",
+      "desc": "A tamper-evident flight recorder and prompt-injection firewall for AI coding agents. Claude Code first; Codex, Cursor and Gemini CLI next.",
+      "lang": "TypeScript",
+      "stars": 3,
+      "forks": 0,
+      "issues": 1,
+      "size": 1701,
+      "pushed": "2026-11-07T23:53:06Z",
+      "created": "2026-10-03T16:53:48Z",
+      "url": "https://github.com/developerfred/agent-blackbox",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0"
+    },
+    {
+      "owner": "developerfred",
       "name": "Bend-PVM",
       "desc": "Smart Contract Language for PolkaVM",
       "lang": "HTML",
@@ -4312,24 +4018,6 @@
       "archived": false,
       "fork": false,
       "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "agent-blackbox",
-      "desc": "A tamper-evident flight recorder and prompt-injection firewall for AI coding agents. Claude Code first; Codex, Cursor and Gemini CLI next.",
-      "lang": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "issues": 1,
-      "size": 1701,
-      "pushed": "2026-11-07T23:53:06Z",
-      "created": "2026-10-03T16:53:48Z",
-      "url": "https://github.com/developerfred/agent-blackbox",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "Apache-2.0"
     },
     {
       "owner": "developerfred",
@@ -4417,54 +4105,26 @@
     }
   ],
   "stats": {
-    "totalRepos": 1284,
-    "trackedRepos": 1284,
+    "totalRepos": 1286,
+    "trackedRepos": 1286,
     "originalRepos": 200,
-    "forkedRepos": 1084,
+    "forkedRepos": 1086,
     "archivedRepos": 0,
-    "totalStars": 154,
+    "totalStars": 155,
     "totalForks": 108,
     "totalIssues": 460,
-    "followers": 496,
+    "followers": 495,
     "totalGists": 56,
     "languages": 14,
     "languagesAll": 21,
-    "pushed7d": 3,
-    "pushed30d": 38,
-    "pushed90d": 57,
-    "latestPush": "2026-11-30T06:19:52Z",
+    "pushed7d": 5,
+    "pushed30d": 18,
+    "pushed90d": 59,
+    "latestPush": "2026-12-07T06:59:58Z",
     "firstRepo": "2019-10-26T19:42:29Z",
-    "newestRepo": "2026-11-28T21:46:41Z"
+    "newestRepo": "2026-12-05T11:09:21Z"
   },
   "activityByDay": [
-    {
-      "date": "2026-11-10",
-      "count": 0
-    },
-    {
-      "date": "2026-11-11",
-      "count": 0
-    },
-    {
-      "date": "2026-11-12",
-      "count": 0
-    },
-    {
-      "date": "2026-11-13",
-      "count": 0
-    },
-    {
-      "date": "2026-11-14",
-      "count": 2
-    },
-    {
-      "date": "2026-11-15",
-      "count": 8
-    },
-    {
-      "date": "2026-11-16",
-      "count": 2
-    },
     {
       "date": "2026-11-17",
       "count": 5
@@ -4519,6 +4179,34 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "count": 4
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
       "count": 0
     }
   ]
