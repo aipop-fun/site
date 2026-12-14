@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:25:10.698Z",
+  "generatedAt": "2026-12-14T20:10:57.070Z",
   "generator": "scripts/sync-github.mjs",
   "accounts": [
     "developerfred",
@@ -12,9 +12,9 @@
       "name": "codingsh",
       "bio": "Blockchain Developer, White Hat, Bridge builder and Decentralization specialist\n\nENS: codingsh.eth",
       "avatar": "https://avatars.githubusercontent.com/u/57037080?v=4",
-      "followers": 492,
+      "followers": 490,
       "following": 1651,
-      "publicRepos": 1255,
+      "publicRepos": 1257,
       "publicGists": 56,
       "location": "codingsh.eth",
       "company": null,
@@ -22,7 +22,7 @@
       "twitter": "Codingsh",
       "hireable": true,
       "createdAt": "2019-10-26T12:23:58Z",
-      "updatedAt": "2026-12-04T21:12:09Z",
+      "updatedAt": "2026-12-14T12:16:38Z",
       "url": "https://github.com/developerfred"
     },
     {
@@ -54,11 +54,29 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 27177,
-      "pushed": "2026-12-07T06:59:58Z",
+      "size": 19190,
+      "pushed": "2026-12-14T03:18:57Z",
       "created": "2026-10-14T18:15:03Z",
       "url": "https://github.com/aipop-fun/site",
       "home": "https://aipop-fun.github.io/site",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": null
+    },
+    {
+      "owner": "developerfred",
+      "name": "ai-coding-foundations",
+      "desc": "Repositório educacional: Do Software 1.0 ao Software 2.0. Formar desenvolvedores que usam IA criticamente, sem perder o entendimento do código. Licença Apache 2.0. Créditos: codin…",
+      "lang": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "issues": 3,
+      "size": 839,
+      "pushed": "2026-12-13T20:03:23Z",
+      "created": "2026-11-03T20:28:36Z",
+      "url": "https://github.com/developerfred/ai-coding-foundations",
+      "home": null,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -72,8 +90,8 @@
       "stars": 1,
       "forks": 2,
       "issues": 6,
-      "size": 31313,
-      "pushed": "2026-12-06T05:12:35Z",
+      "size": 31398,
+      "pushed": "2026-12-13T11:05:26Z",
       "created": "2020-11-12T14:55:20Z",
       "url": "https://github.com/developerfred/developerfred",
       "home": null,
@@ -84,14 +102,50 @@
     },
     {
       "owner": "developerfred",
+      "name": "koinonia",
+      "desc": "κοινωνία — browser-based streaming studio + Zig daemon for Twitch & YouTube, agent-controlled via WebMCP. No OBS.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 6,
+      "size": 826,
+      "pushed": "2026-12-11T17:55:24Z",
+      "created": "2026-10-26T20:37:04Z",
+      "url": "https://github.com/developerfred/koinonia",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "MIT"
+    },
+    {
+      "owner": "developerfred",
+      "name": "nata-stellar",
+      "desc": null,
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 7,
+      "size": 1735,
+      "pushed": "2026-12-11T04:38:06Z",
+      "created": "2026-10-25T22:22:46Z",
+      "url": "https://github.com/developerfred/nata-stellar",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0"
+    },
+    {
+      "owner": "developerfred",
       "name": "developerfred.github.io",
       "desc": "codingsh — an auto-updating build ledger of everything developerfred and aipop-fun ship. Iosevka, Remotion, TypeScript.",
       "lang": "TypeScript",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 13375,
-      "pushed": "2026-11-30T14:54:01Z",
+      "size": 14416,
+      "pushed": "2026-12-07T14:40:42Z",
       "created": "2026-10-14T18:14:58Z",
       "url": "https://github.com/developerfred/developerfred.github.io",
       "home": "https://developerfred.github.io",
@@ -138,24 +192,6 @@
     },
     {
       "owner": "developerfred",
-      "name": "nata-stellar",
-      "desc": null,
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 6,
-      "size": 1712,
-      "pushed": "2026-11-17T06:20:42Z",
-      "created": "2026-10-25T22:22:46Z",
-      "url": "https://github.com/developerfred/nata-stellar",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "Apache-2.0"
-    },
-    {
-      "owner": "developerfred",
       "name": "drips-leaderboard",
       "desc": "Gerador automático de líderboard de contribuidores para o programa Drips Stellar Wave. Consulta a GitHub API por issues fechadas com o label drips-wave, ranqueia contribuidores po…",
       "lang": "TypeScript",
@@ -171,24 +207,6 @@
       "archived": false,
       "fork": false,
       "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "koinonia",
-      "desc": "κοινωνία — browser-based streaming studio + Zig daemon for Twitch & YouTube, agent-controlled via WebMCP. No OBS.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 4,
-      "size": 765,
-      "pushed": "2026-11-14T02:33:45Z",
-      "created": "2026-10-26T20:37:04Z",
-      "url": "https://github.com/developerfred/koinonia",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "MIT"
     },
     {
       "owner": "developerfred",
@@ -268,24 +286,6 @@
       "archived": false,
       "fork": false,
       "license": "MIT"
-    },
-    {
-      "owner": "developerfred",
-      "name": "ai-coding-foundations",
-      "desc": "Repositório educacional: Do Software 1.0 ao Software 2.0. Formar desenvolvedores que usam IA criticamente, sem perder o entendimento do código. Licença Apache 2.0. Créditos: codin…",
-      "lang": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "size": 713,
-      "pushed": "2026-11-03T22:01:02Z",
-      "created": "2026-11-03T20:28:36Z",
-      "url": "https://github.com/developerfred/ai-coding-foundations",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": null
     },
     {
       "owner": "developerfred",
@@ -3704,6 +3704,30 @@
     {
       "account": "developerfred",
       "type": "ForkEvent",
+      "repo": "ahmedkhaleel2004/gitdiagram",
+      "at": "2026-12-08T17:02:09Z",
+      "ref": null,
+      "refType": null,
+      "action": "forked",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "ForkEvent",
+      "repo": "AxonIQ/food-ordering-demo",
+      "at": "2026-12-08T12:20:09Z",
+      "ref": null,
+      "refType": null,
+      "action": "forked",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "ForkEvent",
       "repo": "SinTan1729/chhoto-url",
       "at": "2026-12-05T11:09:21Z",
       "ref": null,
@@ -4105,54 +4129,26 @@
     }
   ],
   "stats": {
-    "totalRepos": 1286,
-    "trackedRepos": 1286,
+    "totalRepos": 1288,
+    "trackedRepos": 1288,
     "originalRepos": 200,
-    "forkedRepos": 1086,
+    "forkedRepos": 1088,
     "archivedRepos": 0,
     "totalStars": 155,
     "totalForks": 108,
-    "totalIssues": 460,
-    "followers": 495,
+    "totalIssues": 466,
+    "followers": 493,
     "totalGists": 56,
     "languages": 14,
     "languagesAll": 21,
-    "pushed7d": 5,
+    "pushed7d": 6,
     "pushed30d": 18,
     "pushed90d": 59,
-    "latestPush": "2026-12-07T06:59:58Z",
+    "latestPush": "2026-12-14T03:18:57Z",
     "firstRepo": "2019-10-26T19:42:29Z",
-    "newestRepo": "2026-12-05T11:09:21Z"
+    "newestRepo": "2026-12-08T17:02:09Z"
   },
   "activityByDay": [
-    {
-      "date": "2026-11-17",
-      "count": 5
-    },
-    {
-      "date": "2026-11-18",
-      "count": 7
-    },
-    {
-      "date": "2026-11-19",
-      "count": 4
-    },
-    {
-      "date": "2026-11-20",
-      "count": 0
-    },
-    {
-      "date": "2026-11-21",
-      "count": 0
-    },
-    {
-      "date": "2026-11-22",
-      "count": 0
-    },
-    {
-      "date": "2026-11-23",
-      "count": 0
-    },
     {
       "date": "2026-11-24",
       "count": 0
@@ -4208,6 +4204,34 @@
     {
       "date": "2026-12-07",
       "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1
     }
   ]
 }
