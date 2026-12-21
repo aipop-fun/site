@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:10:57.070Z",
+  "generatedAt": "2026-12-21T11:20:13.518Z",
   "generator": "scripts/sync-github.mjs",
   "accounts": [
     "developerfred",
@@ -12,7 +12,7 @@
       "name": "codingsh",
       "bio": "Blockchain Developer, White Hat, Bridge builder and Decentralization specialist\n\nENS: codingsh.eth",
       "avatar": "https://avatars.githubusercontent.com/u/57037080?v=4",
-      "followers": 490,
+      "followers": 486,
       "following": 1651,
       "publicRepos": 1257,
       "publicGists": 56,
@@ -22,7 +22,7 @@
       "twitter": "Codingsh",
       "hireable": true,
       "createdAt": "2019-10-26T12:23:58Z",
-      "updatedAt": "2026-12-14T12:16:38Z",
+      "updatedAt": "2026-12-19T00:38:41Z",
       "url": "https://github.com/developerfred"
     },
     {
@@ -54,8 +54,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 19190,
-      "pushed": "2026-12-14T03:18:57Z",
+      "size": 24285,
+      "pushed": "2026-12-21T04:02:52Z",
       "created": "2026-10-14T18:15:03Z",
       "url": "https://github.com/aipop-fun/site",
       "home": "https://aipop-fun.github.io/site",
@@ -63,6 +63,78 @@
       "archived": false,
       "fork": false,
       "license": null
+    },
+    {
+      "owner": "developerfred",
+      "name": "developerfred",
+      "desc": null,
+      "lang": null,
+      "stars": 1,
+      "forks": 2,
+      "issues": 6,
+      "size": 31573,
+      "pushed": "2026-12-20T03:06:33Z",
+      "created": "2020-11-12T14:55:20Z",
+      "url": "https://github.com/developerfred/developerfred",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "MIT"
+    },
+    {
+      "owner": "developerfred",
+      "name": "agent-blackbox",
+      "desc": "A tamper-evident flight recorder and prompt-injection firewall for AI coding agents. Claude Code first; Codex, Cursor and Gemini CLI next.",
+      "lang": "TypeScript",
+      "stars": 3,
+      "forks": 0,
+      "issues": 1,
+      "size": 1706,
+      "pushed": "2026-12-19T23:52:05Z",
+      "created": "2026-10-03T16:53:48Z",
+      "url": "https://github.com/developerfred/agent-blackbox",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0"
+    },
+    {
+      "owner": "developerfred",
+      "name": "developerfred.github.io",
+      "desc": "codingsh — an auto-updating build ledger of everything developerfred and aipop-fun ship. Iosevka, Remotion, TypeScript.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 1,
+      "size": 15515,
+      "pushed": "2026-12-17T15:23:50Z",
+      "created": "2026-10-14T18:14:58Z",
+      "url": "https://github.com/developerfred/developerfred.github.io",
+      "home": "https://developerfred.github.io",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": null
+    },
+    {
+      "owner": "developerfred",
+      "name": "koinonia",
+      "desc": "κοινωνία — browser-based streaming studio + Zig daemon for Twitch & YouTube, agent-controlled via WebMCP. No OBS.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 8,
+      "size": 848,
+      "pushed": "2026-12-17T02:22:15Z",
+      "created": "2026-10-26T20:37:04Z",
+      "url": "https://github.com/developerfred/koinonia",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "MIT"
     },
     {
       "owner": "developerfred",
@@ -84,42 +156,6 @@
     },
     {
       "owner": "developerfred",
-      "name": "developerfred",
-      "desc": null,
-      "lang": null,
-      "stars": 1,
-      "forks": 2,
-      "issues": 6,
-      "size": 31398,
-      "pushed": "2026-12-13T11:05:26Z",
-      "created": "2020-11-12T14:55:20Z",
-      "url": "https://github.com/developerfred/developerfred",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "MIT"
-    },
-    {
-      "owner": "developerfred",
-      "name": "koinonia",
-      "desc": "κοινωνία — browser-based streaming studio + Zig daemon for Twitch & YouTube, agent-controlled via WebMCP. No OBS.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 6,
-      "size": 826,
-      "pushed": "2026-12-11T17:55:24Z",
-      "created": "2026-10-26T20:37:04Z",
-      "url": "https://github.com/developerfred/koinonia",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "MIT"
-    },
-    {
-      "owner": "developerfred",
       "name": "nata-stellar",
       "desc": null,
       "lang": "TypeScript",
@@ -135,24 +171,6 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0"
-    },
-    {
-      "owner": "developerfred",
-      "name": "developerfred.github.io",
-      "desc": "codingsh — an auto-updating build ledger of everything developerfred and aipop-fun ship. Iosevka, Remotion, TypeScript.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "size": 14416,
-      "pushed": "2026-12-07T14:40:42Z",
-      "created": "2026-10-14T18:14:58Z",
-      "url": "https://github.com/developerfred/developerfred.github.io",
-      "home": "https://developerfred.github.io",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": null
     },
     {
       "owner": "developerfred",
@@ -225,24 +243,6 @@
       "archived": false,
       "fork": false,
       "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "agent-blackbox",
-      "desc": "A tamper-evident flight recorder and prompt-injection firewall for AI coding agents. Claude Code first; Codex, Cursor and Gemini CLI next.",
-      "lang": "TypeScript",
-      "stars": 3,
-      "forks": 0,
-      "issues": 1,
-      "size": 1701,
-      "pushed": "2026-11-07T23:53:06Z",
-      "created": "2026-10-03T16:53:48Z",
-      "url": "https://github.com/developerfred/agent-blackbox",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "Apache-2.0"
     },
     {
       "owner": "developerfred",
@@ -3760,138 +3760,6 @@
       "commits": 0,
       "message": null,
       "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "stas00/ml-engineering",
-      "at": "2026-11-19T01:48:20Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "CreateEvent",
-      "repo": "GambiarraFinance/receita-federal-client-python",
-      "at": "2026-11-19T01:38:52Z",
-      "ref": "main",
-      "refType": "branch",
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "CreateEvent",
-      "repo": "GambiarraFinance/skill-calculadora-rtc-gerador-danfse",
-      "at": "2026-11-19T01:19:40Z",
-      "ref": "main",
-      "refType": "branch",
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "wheresryan22/anatomy",
-      "at": "2026-11-18T21:25:57Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "at": "2026-11-18T21:14:52Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "unsplash/datasets",
-      "at": "2026-11-18T00:18:27Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "subhra74/xdm",
-      "at": "2026-11-17T20:44:53Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "elie222/rakazo",
-      "at": "2026-11-17T20:43:59Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "ForkEvent",
-      "repo": "agent-substrate/substrate",
-      "at": "2026-11-15T12:49:52Z",
-      "ref": null,
-      "refType": null,
-      "action": "forked",
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-14T13:45:22Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
-    },
-    {
-      "account": "developerfred",
-      "type": "PushEvent",
-      "repo": "developerfred/maat",
-      "at": "2026-11-14T13:34:22Z",
-      "ref": "refs/heads/main",
-      "refType": null,
-      "action": null,
-      "commits": 0,
-      "message": null,
-      "release": null
     }
   ],
   "topRepos": [
@@ -3975,8 +3843,8 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "size": 1701,
-      "pushed": "2026-11-07T23:53:06Z",
+      "size": 1706,
+      "pushed": "2026-12-19T23:52:05Z",
       "created": "2026-10-03T16:53:48Z",
       "url": "https://github.com/developerfred/agent-blackbox",
       "home": null,
@@ -4136,47 +4004,19 @@
     "archivedRepos": 0,
     "totalStars": 155,
     "totalForks": 108,
-    "totalIssues": 466,
-    "followers": 493,
+    "totalIssues": 469,
+    "followers": 489,
     "totalGists": 56,
     "languages": 14,
     "languagesAll": 21,
-    "pushed7d": 6,
-    "pushed30d": 18,
+    "pushed7d": 5,
+    "pushed30d": 11,
     "pushed90d": 59,
-    "latestPush": "2026-12-14T03:18:57Z",
+    "latestPush": "2026-12-21T04:02:52Z",
     "firstRepo": "2019-10-26T19:42:29Z",
     "newestRepo": "2026-12-08T17:02:09Z"
   },
   "activityByDay": [
-    {
-      "date": "2026-11-24",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "count": 1
-    },
-    {
-      "date": "2026-11-29",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "count": 0
-    },
     {
       "date": "2026-12-01",
       "count": 1
@@ -4231,7 +4071,35 @@
     },
     {
       "date": "2026-12-14",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ]
 }
