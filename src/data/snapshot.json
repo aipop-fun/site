@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:20:13.518Z",
+  "generatedAt": "2026-12-28T12:38:26.608Z",
   "generator": "scripts/sync-github.mjs",
   "accounts": [
     "developerfred",
@@ -22,7 +22,7 @@
       "twitter": "Codingsh",
       "hireable": true,
       "createdAt": "2019-10-26T12:23:58Z",
-      "updatedAt": "2026-12-19T00:38:41Z",
+      "updatedAt": "2026-12-24T18:23:10Z",
       "url": "https://github.com/developerfred"
     },
     {
@@ -54,8 +54,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "size": 24285,
-      "pushed": "2026-12-21T04:02:52Z",
+      "size": 21836,
+      "pushed": "2026-12-28T04:53:26Z",
       "created": "2026-10-14T18:15:03Z",
       "url": "https://github.com/aipop-fun/site",
       "home": "https://aipop-fun.github.io/site",
@@ -72,8 +72,8 @@
       "stars": 1,
       "forks": 2,
       "issues": 6,
-      "size": 31573,
-      "pushed": "2026-12-20T03:06:33Z",
+      "size": 31765,
+      "pushed": "2026-12-28T04:11:01Z",
       "created": "2020-11-12T14:55:20Z",
       "url": "https://github.com/developerfred/developerfred",
       "home": null,
@@ -90,8 +90,8 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "size": 1706,
-      "pushed": "2026-12-19T23:52:05Z",
+      "size": 1707,
+      "pushed": "2026-12-26T23:52:18Z",
       "created": "2026-10-03T16:53:48Z",
       "url": "https://github.com/developerfred/agent-blackbox",
       "home": null,
@@ -102,32 +102,14 @@
     },
     {
       "owner": "developerfred",
-      "name": "developerfred.github.io",
-      "desc": "codingsh — an auto-updating build ledger of everything developerfred and aipop-fun ship. Iosevka, Remotion, TypeScript.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 1,
-      "size": 15515,
-      "pushed": "2026-12-17T15:23:50Z",
-      "created": "2026-10-14T18:14:58Z",
-      "url": "https://github.com/developerfred/developerfred.github.io",
-      "home": "https://developerfred.github.io",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": null
-    },
-    {
-      "owner": "developerfred",
       "name": "koinonia",
       "desc": "κοινωνία — browser-based streaming studio + Zig daemon for Twitch & YouTube, agent-controlled via WebMCP. No OBS.",
       "lang": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "issues": 8,
-      "size": 848,
-      "pushed": "2026-12-17T02:22:15Z",
+      "issues": 9,
+      "size": 909,
+      "pushed": "2026-12-23T15:16:42Z",
       "created": "2026-10-26T20:37:04Z",
       "url": "https://github.com/developerfred/koinonia",
       "home": null,
@@ -135,6 +117,78 @@
       "archived": false,
       "fork": false,
       "license": "MIT"
+    },
+    {
+      "owner": "developerfred",
+      "name": "nata-stellar",
+      "desc": null,
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 7,
+      "size": 1735,
+      "pushed": "2026-12-23T04:55:29Z",
+      "created": "2026-10-25T22:22:46Z",
+      "url": "https://github.com/developerfred/nata-stellar",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0"
+    },
+    {
+      "owner": "developerfred",
+      "name": "x402-cow-gateway",
+      "desc": "Pay-per-quote x402 gateway reselling CoW Protocol swap quotes to AI agents. MCP + Claude Skill + SDK. Powered by codingsh.eth.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 4,
+      "size": 136,
+      "pushed": "2026-12-23T04:33:45Z",
+      "created": "2026-10-09T22:45:29Z",
+      "url": "https://github.com/developerfred/x402-cow-gateway",
+      "home": null,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": null
+    },
+    {
+      "owner": "developerfred",
+      "name": "papi-simulator",
+      "desc": "Polkadot-Api - Learning Tool",
+      "lang": "TypeScript",
+      "stars": 6,
+      "forks": 0,
+      "issues": 12,
+      "size": 3680,
+      "pushed": "2026-12-23T01:30:49Z",
+      "created": "2025-04-07T09:00:00Z",
+      "url": "https://github.com/developerfred/papi-simulator",
+      "home": "https://papi-simulator.aipop.fun",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": "MIT"
+    },
+    {
+      "owner": "developerfred",
+      "name": "developerfred.github.io",
+      "desc": "codingsh — an auto-updating build ledger of everything developerfred and aipop-fun ship. Iosevka, Remotion, TypeScript.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 1,
+      "size": 16605,
+      "pushed": "2026-12-21T11:30:33Z",
+      "created": "2026-10-14T18:14:58Z",
+      "url": "https://github.com/developerfred/developerfred.github.io",
+      "home": "https://developerfred.github.io",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "license": null
     },
     {
       "owner": "developerfred",
@@ -153,24 +207,6 @@
       "archived": false,
       "fork": false,
       "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "nata-stellar",
-      "desc": null,
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 7,
-      "size": 1735,
-      "pushed": "2026-12-11T04:38:06Z",
-      "created": "2026-10-25T22:22:46Z",
-      "url": "https://github.com/developerfred/nata-stellar",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "Apache-2.0"
     },
     {
       "owner": "developerfred",
@@ -220,24 +256,6 @@
       "pushed": "2026-11-15T13:12:15Z",
       "created": "2026-11-15T13:10:03Z",
       "url": "https://github.com/developerfred/drips-leaderboard",
-      "home": null,
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "x402-cow-gateway",
-      "desc": "Pay-per-quote x402 gateway reselling CoW Protocol swap quotes to AI agents. MCP + Claude Skill + SDK. Powered by codingsh.eth.",
-      "lang": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 4,
-      "size": 136,
-      "pushed": "2026-11-13T15:48:13Z",
-      "created": "2026-10-09T22:45:29Z",
-      "url": "https://github.com/developerfred/x402-cow-gateway",
       "home": null,
       "topics": [],
       "archived": false,
@@ -646,24 +664,6 @@
       "archived": false,
       "fork": false,
       "license": null
-    },
-    {
-      "owner": "developerfred",
-      "name": "papi-simulator",
-      "desc": "Polkadot-Api - Learning Tool",
-      "lang": "TypeScript",
-      "stars": 6,
-      "forks": 0,
-      "issues": 12,
-      "size": 3621,
-      "pushed": "2026-06-28T21:17:52Z",
-      "created": "2025-04-07T09:00:00Z",
-      "url": "https://github.com/developerfred/papi-simulator",
-      "home": "https://papi-simulator.aipop.fun",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "license": "MIT"
     },
     {
       "owner": "developerfred",
@@ -3703,6 +3703,102 @@
   "events": [
     {
       "account": "developerfred",
+      "type": "PushEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:30:30Z",
+      "ref": "refs/heads/main",
+      "refType": null,
+      "action": null,
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "PullRequestEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:30:29Z",
+      "ref": null,
+      "refType": null,
+      "action": "merged",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "PullRequestEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:19:47Z",
+      "ref": null,
+      "refType": null,
+      "action": "opened",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "CreateEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:18:48Z",
+      "ref": "feat/seo-aeo-geo",
+      "refType": "branch",
+      "action": null,
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "PushEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:17:05Z",
+      "ref": "refs/heads/main",
+      "refType": null,
+      "action": null,
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "PullRequestEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:17:04Z",
+      "ref": null,
+      "refType": null,
+      "action": "merged",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "PullRequestEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:15:13Z",
+      "ref": null,
+      "refType": null,
+      "action": "opened",
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
+      "type": "CreateEvent",
+      "repo": "developerfred/papi-simulator",
+      "at": "2026-12-23T01:15:11Z",
+      "ref": "feat/contract-studio-wasm-compiler",
+      "refType": "branch",
+      "action": null,
+      "commits": 0,
+      "message": null,
+      "release": null
+    },
+    {
+      "account": "developerfred",
       "type": "ForkEvent",
       "repo": "ahmedkhaleel2004/gitdiagram",
       "at": "2026-12-08T17:02:09Z",
@@ -3807,8 +3903,8 @@
       "stars": 6,
       "forks": 0,
       "issues": 12,
-      "size": 3621,
-      "pushed": "2026-06-28T21:17:52Z",
+      "size": 3680,
+      "pushed": "2026-12-23T01:30:49Z",
       "created": "2025-04-07T09:00:00Z",
       "url": "https://github.com/developerfred/papi-simulator",
       "home": "https://papi-simulator.aipop.fun",
@@ -3843,8 +3939,8 @@
       "stars": 3,
       "forks": 0,
       "issues": 1,
-      "size": 1706,
-      "pushed": "2026-12-19T23:52:05Z",
+      "size": 1707,
+      "pushed": "2026-12-26T23:52:18Z",
       "created": "2026-10-03T16:53:48Z",
       "url": "https://github.com/developerfred/agent-blackbox",
       "home": null,
@@ -4004,47 +4100,19 @@
     "archivedRepos": 0,
     "totalStars": 155,
     "totalForks": 108,
-    "totalIssues": 469,
+    "totalIssues": 470,
     "followers": 489,
     "totalGists": 56,
     "languages": 14,
     "languagesAll": 21,
-    "pushed7d": 5,
-    "pushed30d": 11,
-    "pushed90d": 59,
-    "latestPush": "2026-12-21T04:02:52Z",
+    "pushed7d": 7,
+    "pushed30d": 13,
+    "pushed90d": 60,
+    "latestPush": "2026-12-28T04:53:26Z",
     "firstRepo": "2019-10-26T19:42:29Z",
     "newestRepo": "2026-12-08T17:02:09Z"
   },
   "activityByDay": [
-    {
-      "date": "2026-12-01",
-      "count": 1
-    },
-    {
-      "date": "2026-12-02",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "count": 0
-    },
-    {
-      "date": "2026-12-04",
-      "count": 1
-    },
-    {
-      "date": "2026-12-05",
-      "count": 4
-    },
-    {
-      "date": "2026-12-06",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "count": 0
-    },
     {
       "date": "2026-12-08",
       "count": 3
@@ -4099,6 +4167,34 @@
     },
     {
       "date": "2026-12-21",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 8
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
+    },
+    {
+      "date": "2026-12-28",
       "count": 0
     }
   ]
